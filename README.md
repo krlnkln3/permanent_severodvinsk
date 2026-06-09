@@ -1,0 +1,2 @@
+# permanent_severodvinsk
+permanent_severodvinsk
